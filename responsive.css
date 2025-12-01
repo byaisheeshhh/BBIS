@@ -1,0 +1,161 @@
+/* ------------------------------
+    GLOBAL RESET
+--------------------------------*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f4f6f9;
+}
+
+/* ------------------------------
+    SIDEBAR DESKTOP
+--------------------------------*/
+.sidebar {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 240px;
+    height: 100vh;
+    background: #2c3e50;
+    padding: 20px 0;
+    color: #fff;
+}
+
+.sidebar a {
+    display: block;
+    padding: 12px 20px;
+    color: #fff;
+    text-decoration: none;
+    margin: 8px 0;
+    transition: 0.3s;
+}
+
+.sidebar a:hover {
+    background: #1abc9c;
+}
+
+/* ------------------------------
+    MAIN CONTENT DESKTOP
+--------------------------------*/
+.main-content,
+.main {
+    margin-left: 240px;
+    padding: 20px;
+}
+
+/* ------------------------------
+    MOBILE RESPONSIVE
+--------------------------------*/
+@media (max-width: 768px) {
+
+    /* SIDEBAR → TOP MENU */
+    .sidebar {
+        width: 100%;
+        height: auto;
+        position: relative;
+        text-align: center;
+        padding: 10px 0;
+    }
+
+    .sidebar a {
+        display: inline-block;
+        padding: 10px 15px;
+        margin: 5px;
+        font-size: 14px;
+    }
+
+    /* MAIN CONTENT */
+    .main-content,
+    .main {
+        margin-left: 0 !important;
+        padding: 15px;
+    }
+
+    /* FORMS */
+    input,
+    select,
+    textarea,
+    button {
+        width: 100% !important;
+        font-size: 15px;
+    }
+
+    .form-container,
+    .request-card,
+    .content-card,
+    .box {
+        width: 100%;
+        padding: 15px !important;
+    }
+
+    .header {
+        text-align: center;
+    }
+
+    /* TABLES → RESPONSIVE STACK */
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 10px;
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+
+    th {
+        display: none;
+    }
+
+    tr {
+        display: block;
+        margin-bottom: 15px;
+        background: white;
+        padding: 10px;
+        border-radius: 10px;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    td {
+        display: block;
+        text-align: right;
+        padding: 8px 5px;
+        position: relative;
+        font-size: 15px;
+        border: none !important;
+    }
+
+    td::before {
+        content: attr(data-label);
+        position: absolute;
+        left: 10px;
+        color: #333;
+        font-weight: bold;
+        text-align: left;
+    }
+}
+
+/* ------------------------------
+    BUTTONS
+--------------------------------*/
+button,
+.submit-btn,
+.btn {
+    padding: 12px;
+    background: #1abc9c;
+    border: none;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+button:hover,
+.submit-btn:hover,
+.btn:hover {
+    background: #159a80;
+}
